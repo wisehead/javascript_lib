@@ -1,0 +1,32 @@
+{
+  "name": "javascript_lib",
+  "version": "1.0.0",
+  "description": "git branch -m main master git push -u origin master git push origin --delete main",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wisehead/javascript_lib.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wisehead/javascript_lib/issues"
+  },
+  "homepage": "https://github.com/wisehead/javascript_lib#readme",
+  "dependencies": {
+    "child_process": "^1.0.2",
+    "cookie-parser": "^1.4.7",
+    "datastructures-js": "^13.0.0",
+    "express": "^5.2.1",
+    "lodash": "^4.18.1",
+    "mongodb": "^3.7.4",
+    "multer": "^2.2.0",
+    "playwright": "^1.62.1",
+    "util": "^0.12.5",
+    "utils": "^0.3.1"
+  }
+}

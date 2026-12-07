@@ -18,9 +18,13 @@
   },
   "homepage": "https://github.com/wisehead/javascript_lib#readme",
   "dependencies": {
+    "@datastructures-js/deque": "^1.0.8",
+    "@datastructures-js/queue": "^4.3.0",
+    "@datastructures-js/stack": "^3.1.6",
     "child_process": "^1.0.2",
     "cookie-parser": "^1.4.7",
     "datastructures-js": "^13.0.0",
+    "denque": "^2.1.0",
     "express": "^5.2.1",
     "lodash": "^4.18.1",
     "mongodb": "^3.7.4",
@@ -28,5 +32,9 @@
     "playwright": "^1.62.1",
     "util": "^0.12.5",
     "utils": "^0.3.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
   }
 }

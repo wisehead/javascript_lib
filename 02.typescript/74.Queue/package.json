@@ -1,21 +1,12 @@
 {
   "name": "queue-typescript-demo",
   "version": "1.0.0",
-  "description": "TypeScript Queue 示例（手写 + denque + datastructures-js）",
+  "description": "TypeScript Queue 示例（手写 + denque + datastructures-js）。依赖共用仓库根目录 node_modules，勿在此目录 npm install。",
   "private": true,
   "scripts": {
     "handmade": "tsx 01.queue.ts",
     "denque": "tsx 02.denque.ts",
     "ds": "tsx 03.datastructures_queue.ts",
     "deque": "tsx 04.deque.ts"
-  },
-  "dependencies": {
-    "@datastructures-js/deque": "^1.0.8",
-    "@datastructures-js/queue": "^4.2.3",
-    "denque": "^2.1.0"
-  },
-  "devDependencies": {
-    "tsx": "^4.19.2",
-    "typescript": "^5.7.2"
   }
 }
