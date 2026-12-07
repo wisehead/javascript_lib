@@ -1,0 +1,19 @@
+{
+  "name": "stack-typescript-demo",
+  "version": "1.0.0",
+  "description": "TypeScript Stack 示例（手写 + denque + datastructures-js）",
+  "private": true,
+  "scripts": {
+    "handmade": "tsx 01.stack.ts",
+    "denque": "tsx 02.denque.ts",
+    "ds": "tsx 03.datastructures_stack.ts"
+  },
+  "dependencies": {
+    "@datastructures-js/stack": "^3.1.6",
+    "denque": "^2.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
