@@ -56,7 +56,7 @@ function rearrangeArray(nums: number[]): number[] {
                     pq.pushBack(nums[i]);
                 else if (nums[i] < 0)
                     nq.pushBack(nums[i]);
-                nums[i] = pq.front();
+                nums[i] = pq.front()!;
                 pq.popFront();
             } else if (nums[i] <= 0) {
                 let j = i+1;
@@ -74,7 +74,7 @@ function rearrangeArray(nums: number[]): number[] {
                     nq.pushBack(nums[i]);
                 else if (nums[i] > 0)
                     pq.pushBack(nums[i]);
-                nums[i] = nq.front();
+                nums[i] = nq.front()!;
                 nq.popFront();
             } else if (nums[i] >= 0) {//当前为正或者空
                 //往后找，并把位置置0
