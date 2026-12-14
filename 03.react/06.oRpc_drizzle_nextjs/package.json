@@ -1,0 +1,38 @@
+{
+  "name": "orpc-drizzle-nextjs-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3006",
+    "build": "next build",
+    "start": "next start -p 3006",
+    "db:create": "node scripts/create-db.mjs",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "db:seed": "node scripts/seed.mjs",
+    "db:setup": "npm run db:create && npm run db:migrate && npm run db:seed"
+  },
+  "dependencies": {
+    "@orpc/client": "^1.17.3",
+    "@orpc/server": "^1.17.3",
+    "@orpc/tanstack-query": "^1.17.3",
+    "@tanstack/react-query": "^5.108.7",
+    "dotenv": "^18.0.10",
+    "drizzle-orm": "^0.45.4",
+    "mysql2": "^3.26.5",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "drizzle-kit": "^0.31.11",
+    "typescript": "^7.0.2"
+  }
+}

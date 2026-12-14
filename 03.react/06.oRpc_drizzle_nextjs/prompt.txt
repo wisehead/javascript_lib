@@ -1,0 +1,5 @@
+1.工作目录：/Users/wisehead/github/javascript_lib/03.react/06.oRpc_drizzle_nextjs
+2.基于Next.js + oRPC + Drizzle，实现一个demo。
+3.数据库使用：mysql -h 10.27.77.146 -uroot -p123456。
+4.介绍架构图，主要流程，以及代码解读。
+5.html格式，可以使用mermaid和svg。
